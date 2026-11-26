@@ -1,0 +1,714 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 6 课时 · 选词填空·非谓语 doing · 初中培优样例A</title><style>
+:root{--ink:#1b1f21;--sub:#4a555c;--mute:#8a9299;--line:#e2dcd2;--card:#faf8f3;
+--beige:#f5f1e9;--accent:#8b6a3f;--ok:#237a4e;--bad:#b4443c;--okbg:#eef6f1;--badbg:#fbf0ef}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:17px;line-height:1.75;color:var(--ink);background:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 80px}
+.en{font-family:"Times New Roman",serif}
+.topbar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:980px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;font-size:15px;color:var(--sub)}
+.topbar .t{font-weight:700;color:var(--ink);white-space:nowrap}
+.grow{flex:1}
+.timer{font-family:"Times New Roman",serif;font-size:20px;font-weight:700;color:var(--accent)}
+.bar{height:5px;background:var(--beige);border-radius:99px;overflow:hidden;flex:0 0 130px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14.5px;padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;color:var(--ink)}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.ghost{color:var(--mute)}
+header.cover{padding:52px 0 8px}
+.eyebrow{font-size:14px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:33px;line-height:1.3;margin:10px 0 12px}
+.lede{font-size:17.5px;color:var(--sub);max-width:34em}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.meta span{font-size:14.5px;padding:5px 11px;border:1px solid var(--line);border-radius:99px;color:var(--sub)}
+.sect{margin-top:44px}
+.sect-h{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:9px}
+.sect-h .no{font-size:15px;font-weight:700;color:var(--accent);letter-spacing:.14em}
+.sect-h h2{font-size:23px}
+.sect-h .cid{margin-left:auto;font-size:14px;color:var(--mute);font-family:"Times New Roman",serif}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.flow div{border:1px solid var(--line);border-radius:10px;padding:13px 15px;background:var(--card)}
+.flow b{display:block;font-size:16px}
+.flow span{font-size:14px;color:var(--sub)}
+.tip{margin-top:18px;background:var(--beige);border-radius:10px;padding:14px 18px;font-size:16px}
+.tip b{color:var(--accent)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.rules div{border-left:3px solid var(--accent);padding-left:12px;font-size:15.5px;color:var(--sub)}
+.rules b{display:block;color:var(--ink);font-size:16px}
+.samples{margin-top:14px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.samples table{width:100%;border-collapse:collapse}
+.samples td{padding:8px 12px;border-top:1px solid var(--line);font-size:15.5px}
+.samples tr:first-child td{border-top:0}
+.samples .e{font-family:"Times New Roman",serif;font-size:16.5px}
+.bank{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 4px}
+.bank .w{font-family:"Times New Roman",serif;font-size:18px;padding:5px 13px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.passage{font-family:"Times New Roman",serif;font-size:19.5px;line-height:2;margin-top:10px;text-align:justify}
+.blk{border-bottom:1px solid #9aa1a6;padding:0 2px;white-space:nowrap}
+.blk i{font-style:normal}
+.blk.ok{border-color:var(--ok);color:var(--ok);font-weight:700}
+.blk.bad{border-color:var(--bad);color:var(--bad);font-weight:700}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:20px}
+.q{border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.q .qh{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--sub);margin-bottom:7px}
+.q .qh b{font-size:16px;color:var(--ink)}
+.q .qh .st{margin-left:auto;font-size:13px;color:var(--mute)}
+.opts{display:flex;flex-wrap:wrap;gap:7px}
+.opt{font-family:"Times New Roman",serif;font-size:17.5px;padding:5px 13px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok);font-weight:700}
+.opt.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad);text-decoration:line-through}
+.q .exp{display:none;margin-top:8px;font-size:14.5px;line-height:1.6;color:var(--sub);border-top:1px dashed var(--line);padding-top:7px}
+.q.done .exp{display:block}
+.q.right{border-color:#bfd8c9}.q.wrong{border-color:#e3c4c0}
+.scoreline{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:15px;color:var(--sub)}
+.scoreline b{font-size:19px;color:var(--ink)}
+.answers{margin-top:20px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.answers .ah{padding:11px 16px;background:var(--beige);font-size:15px;color:var(--sub)}
+.answers .ah b{color:var(--ink)}
+.answers table{width:100%;border-collapse:collapse}
+.answers td,.answers th{font-size:15px;padding:7px 12px;border-top:1px solid var(--line);text-align:left}
+.answers th{font-size:14px;color:var(--sub);background:#fffdf9}
+.answers td.a{font-family:"Times New Roman",serif;font-size:17px;font-weight:700;white-space:nowrap}
+.answers.locked table{filter:blur(5px);user-select:none;pointer-events:none}
+.answers .mask{padding:13px 16px;font-size:15px;color:var(--mute);border-top:1px dashed var(--line)}
+.answers:not(.locked) .mask{display:none}
+.cause{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.cause .c{border:1px solid var(--line);border-radius:10px;padding:13px 14px;text-align:center}
+.cause .c b{display:block;font-size:15px;margin-bottom:6px}
+.cause .c .n{font-family:"Times New Roman",serif;font-size:26px}
+.cause .c .row{display:flex;gap:8px;justify-content:center;margin-top:6px}
+.cause .c button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:16px}
+.next{margin-top:16px;border:1px solid var(--ink);border-radius:10px;padding:16px 18px}
+.next h3{font-size:17px;margin-bottom:6px}
+.next p{font-size:15.5px;color:var(--sub)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:9px;font-size:15px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.footnote{margin-top:30px;font-size:14px;color:var(--mute)}
+@media (max-width:820px){.flow,.rules,.cause,.sum,.qs{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.flow,.rules,.cause,.sum,.qs{grid-template-columns:1fr}.topbar .t{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><div class="topbar"><div class="inner"><span class="t">第 6 课时 · 选词填空·非谓语 doing</span><span id="pcount">0 / 20</span><div class="bar"><i id="pbar"></i></div><span>正确 <b id="pright">0</b></span><span class="grow"></span><span class="timer" id="timer">10:00</span><button class="btn primary" id="btnStart">开始计时</button><button class="btn" id="btnExport">导出记录</button><button class="btn ghost" id="btnClear">清零</button></div></div><div class="wrap"><header class="cover"><div class="eyebrow">专项突破 · 学生课件</div><h1>选词填空 · 非谓语动词 doing</h1><p class="lede">10 分钟小卷把情态动词 must / have to 叫回来，然后只学一件事：enjoy / finish / practise / keep 后面的动词要变 -ing。</p><div class="meta"><span>2026.11.16 · 19:00—20:00</span><span>20 题 · 每空 1 分</span><span>点选即批改 · 记录可导出</span></div></header><div class="flow"><div><b>0—10 分钟</b><span>限时小卷 10 空，带计时</span></div><div><b>10—18 分钟</b><span>批小卷，记四类错因</span></div><div><b>18—33 分钟</b><span>主考点讲练</span></div><div><b>33—55 分钟</b><span>当堂 10 空 + 错因登记</span></div></div><div class="tip"><b>今天只记一句：</b>enjoy / finish / practise / keep / mind 后面，动词一律 -ing，不加 to。</div><section class="sect" data-sec="quiz"><div class="sect-h"><span class="no">一</span><h2>限时小卷 · 10 分钟</h2><span class="cid">C8 · 基础02</span></div><div class="tip"><b>这一篇只考：</b>规则与秩序（must / have to）· 空位为复数与词性复现</div><div class="bank"><span class="w">voice</span><span class="w">place</span><span class="w">lose</span><span class="w">quick</span><span class="w">care</span><span class="w">noise</span><span class="w">good</span><span class="w">book</span><span class="w">help</span><span class="w">happy</span></div><div class="passage">Every school has rules, and our school has many rules, too. We must get to school before eight in the morning. We have to wear our school uniforms from Monday to Friday. In the library, we must keep our <span class="blk" data-q="quiz-1">（1）<i>______</i></span> down and walk slowly. We have to put the magazines back in the right <span class="blk" data-q="quiz-2">（2）<i>______</i></span> on time. If a book is <span class="blk" data-q="quiz-3">（3）<i>______</i></span>, we must pay for it. In the dining hall, we must wait in line and not waste food. We have to wash our hands <span class="blk" data-q="quiz-4">（4）<i>______</i></span> before we eat. On the playground, we must be <span class="blk" data-q="quiz-5">（5）<i>______</i></span> and follow the rules. We must not run in the classroom because we can hear loud <span class="blk" data-q="quiz-6">（6）<i>______</i></span>. Our teacher says that rules can help us become <span class="blk" data-q="quiz-7">（7）<i>______</i></span> people. We have to put our <span class="blk" data-q="quiz-8">（8）<i>______</i></span> in the right order every day. We must also be <span class="blk" data-q="quiz-9">（9）<i>______</i></span> to our teachers and classmates. These rules are important for every student in our school. Every class has different rules, but we must follow all of them. In the morning, we have to clean the classroom and open the windows. At first, some students felt unhappy about the rules. But now we know that rules can make our school a <span class="blk" data-q="quiz-10">（10）<i>______</i></span> place.</div><div class="scoreline">得分 <b>0 / 10</b><span>·</span><span>点完自动解锁答案</span></div><div class="qs"><div class="q" id="quiz-1" data-a="voices" data-xw-shuffled="1"><div class="qh"><b>（1）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="voicing">voicing</button><button class="opt" data-v="voiced">voiced</button><button class="opt" data-v="voices">voices</button><button class="opt" data-v="voice">voice</button></div><div class="exp" data-why="our 后接复数：voice → voices。">our 后接复数：voice → voices。 ｜ 错因：漏复数</div></div><div class="q" id="quiz-2" data-a="places" data-xw-shuffled="1"><div class="qh"><b>（2）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="place">place</button><button class="opt" data-v="placing">placing</button><button class="opt" data-v="placed">placed</button><button class="opt" data-v="places">places</button></div><div class="exp" data-why="the right 后接复数：place → places。">the right 后接复数：place → places。 ｜ 错因：漏复数</div></div><div class="q" id="quiz-3" data-a="lost" data-xw-shuffled="1"><div class="qh"><b>（3）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="lost">lost</button><button class="opt" data-v="losing">losing</button><button class="opt" data-v="loses">loses</button><button class="opt" data-v="lose">lose</button></div><div class="exp" data-why="is ___ 表被动，用过去分词：lose → lost。">is ___ 表被动，用过去分词：lose → lost。 ｜ 错因：被动形式错</div></div><div class="q" id="quiz-4" data-a="quickly" data-xw-shuffled="1"><div class="qh"><b>（4）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="quickness">quickness</button><button class="opt" data-v="quickly">quickly</button><button class="opt" data-v="quick">quick</button><button class="opt" data-v="quicker">quicker</button></div><div class="exp" data-why="修饰 wash 用副词：quick → quickly。">修饰 wash 用副词：quick → quickly。 ｜ 错因：词性判错</div></div><div class="q" id="quiz-5" data-a="careful" data-xw-shuffled="1"><div class="qh"><b>（5）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="careful">careful</button><button class="opt" data-v="carefuly">carefuly</button><button class="opt" data-v="care">care</button><button class="opt" data-v="carefully">carefully</button></div><div class="exp" data-why="be 后接形容词：care → careful。">be 后接形容词：care → careful。 ｜ 错因：词性判错</div></div><div class="q" id="quiz-6" data-a="noises" data-xw-shuffled="1"><div class="qh"><b>（6）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="noised">noised</button><button class="opt" data-v="noisy">noisy</button><button class="opt" data-v="noises">noises</button><button class="opt" data-v="noise">noise</button></div><div class="exp" data-why="loud 后接复数：noise → noises。">loud 后接复数：noise → noises。 ｜ 错因：漏复数</div></div><div class="q" id="quiz-7" data-a="better" data-xw-shuffled="1"><div class="qh"><b>（7）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="well">well</button><button class="opt" data-v="good">good</button><button class="opt" data-v="best">best</button><button class="opt" data-v="better">better</button></div><div class="exp" data-why="become 后接比较级：good → better。">become 后接比较级：good → better。 ｜ 错因：比较级错</div></div><div class="q" id="quiz-8" data-a="books" data-xw-shuffled="1"><div class="qh"><b>（8）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="bookes">bookes</button><button class="opt" data-v="books">books</button><button class="opt" data-v="booking">booking</button><button class="opt" data-v="book">book</button></div><div class="exp" data-why="our 后接复数：book → books。">our 后接复数：book → books。 ｜ 错因：漏复数</div></div><div class="q" id="quiz-9" data-a="helpful" data-xw-shuffled="1"><div class="qh"><b>（9）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="helpful">helpful</button><button class="opt" data-v="helply">helply</button><button class="opt" data-v="helped">helped</button><button class="opt" data-v="help">help</button></div><div class="exp" data-why="be 后接形容词：help → helpful。">be 后接形容词：help → helpful。 ｜ 错因：词性判错</div></div><div class="q" id="quiz-10" data-a="happier" data-xw-shuffled="1"><div class="qh"><b>（10）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="happy">happy</button><button class="opt" data-v="happily">happily</button><button class="opt" data-v="happiness">happiness</button><button class="opt" data-v="happier">happier</button></div><div class="exp" data-why="a … place 前用比较级：happy → happier。">a … place 前用比较级：happy → happier。 ｜ 错因：比较级错</div></div></div><div class="answers locked"><div class="ah">对答案：<b>答完 10 题后解锁</b></div><table><thead><tr><th style="width:10%">空</th><th style="width:22%">答案</th><th style="width:18%">依据</th><th>一句解析</th></tr></thead><tbody><tr><td>（1）</td><td class="a">voices</td><td>搭配</td><td>our 后接复数：voice → voices。</td></tr><tr><td>（2）</td><td class="a">places</td><td>搭配</td><td>the right 后接复数：place → places。</td></tr><tr><td>（3）</td><td class="a">lost</td><td>逻辑</td><td>is ___ 表被动，用过去分词：lose → lost。</td></tr><tr><td>（4）</td><td class="a">quickly</td><td>成分</td><td>修饰 wash 用副词：quick → quickly。</td></tr><tr><td>（5）</td><td class="a">careful</td><td>成分</td><td>be 后接形容词：care → careful。</td></tr><tr><td>（6）</td><td class="a">noises</td><td>搭配</td><td>loud 后接复数：noise → noises。</td></tr><tr><td>（7）</td><td class="a">better</td><td>逻辑</td><td>become 后接比较级：good → better。</td></tr><tr><td>（8）</td><td class="a">books</td><td>搭配</td><td>our 后接复数：book → books。</td></tr><tr><td>（9）</td><td class="a">helpful</td><td>成分</td><td>be 后接形容词：help → helpful。</td></tr><tr><td>（10）</td><td class="a">happier</td><td>语义</td><td>a … place 前用比较级：happy → happier。</td></tr></tbody></table><div class="mask">还有 10 题没答，答完自动解锁。</div></div></section><section class="sect"><div class="sect-h"><span class="no">二</span><h2>主考点 · 非谓语动词 doing</h2><span class="cid">C9 · 基础01</span></div><div class="rules"><div><b>看前面</b>空前是 enjoy / finish / practise / keep / mind / love 这类动词，空里不能放动词原形。</div><div><b>动词变 doing</b>动词后接动作一律 -ing：去 e write→writing、practise→practising；双写 swim→swimming；直接加 read→reading。</div><div><b>看空后</b>空后已经有 to 的，多半是不定式；空后没有 to、前面又是上面这些动词，就填 -ing。</div></div><div class="samples"><table><tr><td class="e">enjoy doing</td><td class="e">read → reading</td><td style="color:#4a555c">我喜欢读故事。</td></tr><tr><td class="e">finish doing</td><td class="e">write → writing</td><td style="color:#4a555c">写完作业再出去。</td></tr><tr><td class="e">practise doing</td><td class="e">speak → speaking</td><td style="color:#4a555c">每天练口语五分钟。</td></tr><tr><td class="e">keep doing</td><td class="e">ask → asking</td><td style="color:#4a555c">不懂就一直问。</td></tr><tr><td class="e">mind doing</td><td class="e">make → making</td><td style="color:#4a555c">不介意犯错。</td></tr></table></div><div class="tip" style="margin-top:14px"><b>立刻说：</b>enjoy ____（read）／ finish ____（write）／ keep ____（practise）—— 三个都只填 -ing，不加 to。</div></section><section class="sect" data-sec="main"><div class="sect-h"><span class="no">三</span><h2>当堂 10 空</h2><span class="cid">C9 · 基础01</span></div><div class="tip"><b>这一篇只考：</b>非谓语动词（to do / doing）</div><div class="bank"><span class="w">story</span><span class="w">game</span><span class="w">train</span><span class="w">picture</span><span class="w">draw</span><span class="w">practice</span><span class="w">listen</span><span class="w">swim</span><span class="w">music</span><span class="w">interest</span></div><div class="passage">Many students have many hobbies, and our school has many clubs for them. I want to join the reading club because I enjoy reading <span class="blk" data-q="main-1">（1）<i>______</i></span> in my free time. My friend Tom likes playing <span class="blk" data-q="main-2">（2）<i>______</i></span>, and he is good at scoring goals. He practices <span class="blk" data-q="main-3">（3）<i>______</i></span> every day, and he hopes to be a good player. Lily is interested in art, and she wants to learn to draw <span class="blk" data-q="main-4">（4）<i>______</i></span>. She often finishes her homework early and then practices <span class="blk" data-q="main-5">（5）<i>______</i></span>. Our teacher says that we should decide to do one thing well. If we keep <span class="blk" data-q="main-6">（6）<i>______</i></span> every day, we can make great progress. Some students like <span class="blk" data-q="main-7">（7）<i>______</i></span> to music, and some enjoy <span class="blk" data-q="main-8">（8）<i>______</i></span> in the pool. My cousin wants to be a <span class="blk" data-q="main-9">（9）<i>______</i></span>, and he practices the piano every evening. He hopes to play in a big show one day. I think hobbies can make our life more <span class="blk" data-q="main-10">（10）<i>______</i></span>. They can also help us relax after a busy day. We can learn a lot from them, and we can also make new friends there. Tom plays football with his friends after school every day. Lily draws birds and flowers in her notebook.</div><div class="scoreline">得分 <b>0 / 10</b><span>·</span><span>点完自动解锁答案</span></div><div class="qs"><div class="q" id="main-1" data-a="stories" data-xw-shuffled="1"><div class="qh"><b>（1）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="storys">storys</button><button class="opt" data-v="storied">storied</button><button class="opt" data-v="stories">stories</button><button class="opt" data-v="story">story</button></div><div class="exp" data-why="reading 后接复数，辅音字母加 y：story → stories。">reading 后接复数，辅音字母加 y：story → stories。 ｜ 错因：y 变 i 漏</div></div><div class="q" id="main-2" data-a="games" data-xw-shuffled="1"><div class="qh"><b>（2）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="games'">games'</button><button class="opt" data-v="games">games</button><button class="opt" data-v="game">game</button><button class="opt" data-v="gaming">gaming</button></div><div class="exp" data-why="playing 后接复数：game → games。">playing 后接复数：game → games。 ｜ 错因：漏复数</div></div><div class="q" id="main-3" data-a="training" data-xw-shuffled="1"><div class="qh"><b>（3）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="training">training</button><button class="opt" data-v="train">train</button><button class="opt" data-v="to train">to train</button><button class="opt" data-v="trained">trained</button></div><div class="exp" data-why="practice 后接动名词：train → training。">practice 后接动名词：train → training。 ｜ 错因：动名词拼错</div></div><div class="q" id="main-4" data-a="pictures" data-xw-shuffled="1"><div class="qh"><b>（4）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="pictured">pictured</button><button class="opt" data-v="picturing">picturing</button><button class="opt" data-v="pictures">pictures</button><button class="opt" data-v="picture">picture</button></div><div class="exp" data-why="draw 后接复数：picture → pictures。">draw 后接复数：picture → pictures。 ｜ 错因：漏复数</div></div><div class="q" id="main-5" data-a="drawing" data-xw-shuffled="1"><div class="qh"><b>（5）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="drew">drew</button><button class="opt" data-v="to draw">to draw</button><button class="opt" data-v="draw">draw</button><button class="opt" data-v="drawing">drawing</button></div><div class="exp" data-why="practice 后接动名词，去 e：draw → drawing。">practice 后接动名词，去 e：draw → drawing。 ｜ 错因：动名词拼错</div></div><div class="q" id="main-6" data-a="practicing" data-xw-shuffled="1"><div class="qh"><b>（6）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="practice">practice</button><button class="opt" data-v="practicing">practicing</button><button class="opt" data-v="to practice">to practice</button><button class="opt" data-v="practiced">practiced</button></div><div class="exp" data-why="keep 后接动名词，去 e：practice → practicing。">keep 后接动名词，去 e：practice → practicing。 ｜ 错因：动名词拼错</div></div><div class="q" id="main-7" data-a="listening" data-xw-shuffled="1"><div class="qh"><b>（7）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="listened">listened</button><button class="opt" data-v="to listen">to listen</button><button class="opt" data-v="listen">listen</button><button class="opt" data-v="listening">listening</button></div><div class="exp" data-why="like 后接动名词：listen → listening。">like 后接动名词：listen → listening。 ｜ 错因：动名词拼错</div></div><div class="q" id="main-8" data-a="swimming" data-xw-shuffled="1"><div class="qh"><b>（8）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="swimming's">swimming's</button><button class="opt" data-v="to swim">to swim</button><button class="opt" data-v="swimming">swimming</button><button class="opt" data-v="swim">swim</button></div><div class="exp" data-why="enjoy 后接动名词，双写 m：swim → swimming。">enjoy 后接动名词，双写 m：swim → swimming。 ｜ 错因：动名词拼错</div></div><div class="q" id="main-9" data-a="musician" data-xw-shuffled="1"><div class="qh"><b>（9）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="musician">musician</button><button class="opt" data-v="music">music</button><button class="opt" data-v="musical">musical</button><button class="opt" data-v="musically">musically</button></div><div class="exp" data-why="a 后接表示人的名词：music → musician。">a 后接表示人的名词：music → musician。 ｜ 错因：词性判错</div></div><div class="q" id="main-10" data-a="interesting" data-xw-shuffled="1"><div class="qh"><b>（10）</b><span class="st"></span></div><div class="opts"><button class="opt" data-v="interested">interested</button><button class="opt" data-v="interesting">interesting</button><button class="opt" data-v="interests">interests</button><button class="opt" data-v="interest">interest</button></div><div class="exp" data-why="make … more ___ 要形容词：interest → interesting。">make … more ___ 要形容词：interest → interesting。 ｜ 错因：词性判错</div></div></div><div class="answers locked"><div class="ah">对答案：<b>答完 10 题后解锁</b></div><table><thead><tr><th style="width:10%">空</th><th style="width:22%">答案</th><th style="width:18%">依据</th><th>一句解析</th></tr></thead><tbody><tr><td>（1）</td><td class="a">stories</td><td>搭配</td><td>reading 后接复数，辅音字母加 y：story → stories。</td></tr><tr><td>（2）</td><td class="a">games</td><td>搭配</td><td>playing 后接复数：game → games。</td></tr><tr><td>（3）</td><td class="a">training</td><td>搭配</td><td>practice 后接动名词：train → training。</td></tr><tr><td>（4）</td><td class="a">pictures</td><td>搭配</td><td>draw 后接复数：picture → pictures。</td></tr><tr><td>（5）</td><td class="a">drawing</td><td>成分</td><td>practice 后接动名词，去 e：draw → drawing。</td></tr><tr><td>（6）</td><td class="a">practicing</td><td>成分</td><td>keep 后接动名词，去 e：practice → practicing。</td></tr><tr><td>（7）</td><td class="a">listening</td><td>搭配</td><td>like 后接动名词：listen → listening。</td></tr><tr><td>（8）</td><td class="a">swimming</td><td>搭配</td><td>enjoy 后接动名词，双写 m：swim → swimming。</td></tr><tr><td>（9）</td><td class="a">musician</td><td>逻辑</td><td>a 后接表示人的名词：music → musician。</td></tr><tr><td>（10）</td><td class="a">interesting</td><td>逻辑</td><td>make … more ___ 要形容词：interest → interesting。</td></tr></tbody></table><div class="mask">还有 10 题没答，答完自动解锁。</div></div></section><section class="sect"><div class="sect-h"><span class="no">四</span><h2>错因登记</h2></div><div class="cause"><div class="c" data-k="该变没变"><b>该变没变</b><span class="n">0</span><div class="row"><button data-cause="该变没变" data-dir="1">+</button><button data-cause="该变没变" data-dir="0">−</button></div></div><div class="c" data-k="词性判错"><b>词性判错</b><span class="n">0</span><div class="row"><button data-cause="词性判错" data-dir="1">+</button><button data-cause="词性判错" data-dir="0">−</button></div></div><div class="c" data-k="多词当少词"><b>多词当少词</b><span class="n">0</span><div class="row"><button data-cause="多词当少词" data-dir="1">+</button><button data-cause="多词当少词" data-dir="0">−</button></div></div><div class="c" data-k="搭配不熟"><b>搭配不熟</b><span class="n">0</span><div class="row"><button data-cause="搭配不熟" data-dir="1">+</button><button data-cause="搭配不熟" data-dir="0">−</button></div></div></div><div class="next"><h3>下课看这一条</h3><p>哪一类错因最多，就只练那一类：该变没变 → 抄五个 doing 短语；词性判错 → 背 keep / practise / mind 三个搭配；多词当少词 → 圈掉题干里已有的 to；搭配不熟 → 五个短语造句。</p></div><p class="footnote">本页无外链资源：系统字体，图形用 CSS，不含任何外部图片。答题记录与错因计数存在本机浏览器，可导出 JSON 交老师。</p></section></div><div class="toast" id="toast"></div><script>
+(function(){
+  var KEY='lmx_course_1116', MKEY='lmx_course_1116_meta';
+  var TOTAL=document.querySelectorAll('.q').length;
+  var recs=[], meta={};
+  try{recs=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){recs=[];}
+  try{meta=JSON.parse(localStorage.getItem(MKEY)||'{}');}catch(e){meta={};}
+  function save(){localStorage.setItem(KEY,JSON.stringify(recs));localStorage.setItem(MKEY,JSON.stringify(meta));}
+  function find(id){for(var i=0;i<recs.length;i++){if(recs[i].q===id)return recs[i];}return null;}
+  function paint(q,chosen){
+    var ans=q.getAttribute('data-a'), ok=(chosen===ans);
+    q.classList.add('done', ok?'right':'wrong');
+    var os=q.querySelectorAll('.opt');
+    for(var i=0;i<os.length;i++){os[i].disabled=true;
+      if(os[i].getAttribute('data-v')===ans)os[i].classList.add('ok');
+      else if(os[i].getAttribute('data-v')===chosen)os[i].classList.add('bad');}
+    q.querySelector('.st').textContent=ok?'已答对':'已答错';
+    var bq=document.querySelector('.blk[data-q="'+q.id+'"]');
+    if(bq){bq.className='blk '+(ok?'ok':'bad');bq.querySelector('i').textContent=chosen;}
+  }
+  function refresh(){
+    var done=0,right=0;
+    for(var i=0;i<recs.length;i++){done++;if(recs[i].ok)right++;}
+    document.getElementById('pcount').textContent=done+' / '+TOTAL;
+    document.getElementById('pright').textContent=right;
+    document.getElementById('pbar').style.width=(done/TOTAL*100)+'%';
+    var secs=document.querySelectorAll('.sect[data-sec]');
+    for(var s=0;s<secs.length;s++){
+      var sec=secs[s],qs=sec.querySelectorAll('.q'),d=0,r=0;
+      for(var j=0;j<qs.length;j++){var rec=find(qs[j].id);if(rec){d++;if(rec.ok)r++;}}
+      var sc=sec.querySelector('.scoreline b');if(sc)sc.textContent=r+' / '+qs.length;
+      var box=sec.querySelector('.answers');
+      if(box){
+        if(d>=qs.length){box.classList.remove('locked');box.querySelector('.ah b').textContent='已全部作答';}
+        else{box.classList.add('locked');box.querySelector('.mask').textContent='还有 '+(qs.length-d)+' 题没答，答完自动解锁。';}
+      }
+    }
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.classList&&t.classList.contains('opt')){
+      var q=t.closest('.q');
+      if(!q||q.classList.contains('done'))return;
+      var chosen=t.getAttribute('data-v'), ans=q.getAttribute('data-a'), ok=(chosen===ans);
+      paint(q,chosen);
+      recs=recs.filter(function(r){return r.q!==q.id;});
+      recs.push({q:q.id,k:chosen,a:ans,ok:ok,t:new Date().toISOString(),sec:q.closest('.sect').getAttribute('data-sec')||''});
+      save();refresh();
+      if(!ok)toast('错在这一处：'+q.querySelector('.exp').getAttribute('data-why'));
+      return;
+    }
+    if(t.id==='btnStart'){startTimer();return;}
+    if(t.id==='btnExport'){exportRecs();return;}
+    if(t.id==='btnClear'){
+      if(!confirm('清空本页记录？'))return;
+      recs=[];meta={};save();
+      var qs=document.querySelectorAll('.q');
+      for(var i=0;i<qs.length;i++){qs[i].classList.remove('done','right','wrong');
+        qs[i].querySelector('.st').textContent='';
+        var os=qs[i].querySelectorAll('.opt');
+        for(var k=0;k<os.length;k++){os[k].disabled=false;os[k].classList.remove('ok','bad');}}
+      var bs=document.querySelectorAll('.blk');
+      for(var b=0;b<bs.length;b++){bs[b].className='blk';bs[b].querySelector('i').textContent='______';}
+      document.querySelectorAll('.cause .n').forEach(function(n){n.textContent='0';});
+      clearInterval(tid);document.getElementById('timer').textContent='10:00';
+      document.getElementById('btnStart').disabled=false;
+      refresh();toast('记录已清空');return;
+    }
+    if(t.dataset&&t.dataset.cause){
+      var key=t.dataset.cause, dir=t.dataset.dir?1:-1;
+      meta.causes=meta.causes||{};
+      var v=(meta.causes[key]||0)+dir; if(v<0)v=0;
+      meta.causes[key]=v;
+      document.querySelector('.cause .c[data-k="'+key+'"] .n').textContent=v;
+      save();return;
+    }
+  });
+  var tid=null;
+  function startTimer(){
+    var left=10*60, el=document.getElementById('timer'), btn=document.getElementById('btnStart');
+    btn.disabled=true;
+    tid=setInterval(function(){
+      left--;
+      var m=Math.floor(left/60), s=left%60;
+      el.textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+      if(left<=0){clearInterval(tid);el.textContent='00:00';meta.used=600;save();
+        document.querySelectorAll('[data-sec="quiz"] .q').forEach(function(q){
+          if(!q.classList.contains('done')){q.querySelectorAll('.opt').forEach(function(o){o.disabled=true;});}
+        });
+        toast('时间到，小卷收卷');}
+    },1000);
+  }
+  function exportRecs(){
+    var payload={student:'初中培优样例A',lesson:'2026.11.16 选词填空专项',exported:new Date().toISOString(),total:TOTAL,records:recs,meta:meta};
+    var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+    var a=document.createElement('a'),d=new Date(),p=function(n){return(n<10?'0':'')+n;};
+    a.href=URL.createObjectURL(blob);
+    a.download='初中培优样例A_课件记录_1116_'+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+p(d.getHours())+p(d.getMinutes())+'.json';
+    a.click();URL.revokeObjectURL(a.href);toast('记录已导出');
+  }
+  var tt=null;
+  function toast(m){var el=document.getElementById('toast');el.textContent=m;el.classList.add('on');
+    clearTimeout(tt);tt=setTimeout(function(){el.classList.remove('on');},2600);}
+  for(var i=0;i<recs.length;i++){var q=document.getElementById(recs[i].q);
+    if(q&&!q.classList.contains('done'))paint(q,recs[i].k);}
+  if(meta.causes){Object.keys(meta.causes).forEach(function(k){
+    var n=document.querySelector('.cause .c[data-k="'+k+'"] .n');
+    if(n)n.textContent=meta.causes[k];});}
+  refresh();
+})();
+</script>
+
+
+
+<!-- XW-COMMON-V1 -->
+<style>
+@keyframes xwCnIn{from{opacity:0;transform:translateY(2px);}to{opacity:1;transform:none;}}
+@keyframes xwFill{from{width:0;}to{width:100%;}}}
+}</style>
+
+
+<!-- /XW-COMMON-V1 -->
+
+<script id="autoNextPatch" data-v="3">
+/* 答对自动跳、答错才出「下一题」（2026-11-22 郭老师定）——叠加补丁，不改原引擎 */
+(function(){
+  "use strict";
+  var DELAY=700;
+  function nextOf(f){
+    if(f&&f.querySelector){var nb=f.querySelector(".qf-next");if(nb){return nb;}}
+    var d=document.getElementById("qnext"); if(d){return d;}
+    var x=document.querySelector(".qnextx"); if(x){return x;}
+    return null;
+  }
+  function barOf(nb){ if(!nb){return null;} return nb.closest(".qf-bar")||nb; }
+  function hide(nb){var b=barOf(nb);if(b){b.style.visibility="hidden";}}
+  function show(nb){var b=barOf(nb);if(b){b.style.visibility="visible";}}
+  function advance(nb){
+    if(!nb){return;}
+    hide(nb);
+    setTimeout(function(){
+      nb.disabled=false;
+      if((nb.textContent||"").indexOf("完成")>=0){show(nb);return;}
+      nb.click();
+    },DELAY);
+  }
+  function stepOf(el){return el.closest?el.closest(".qstep"):null;}
+  document.querySelectorAll(".qflow").forEach(function(f){hide(nextOf(f));});
+  hide(document.getElementById("qnext"));
+  document.querySelectorAll(".qnextx").forEach(function(b){hide(b);});
+  new MutationObserver(function(ms){
+    ms.forEach(function(m){
+      var t=m.target;
+      if(!t.classList||!t.classList.contains("qstep")||t.hidden){return;}
+      var f=t.closest(".qflow");
+      hide(nextOf(f)||document.getElementById("qnext"));
+    });
+  }).observe(document.body,{subtree:true,attributes:true,attributeFilter:["hidden"]});
+  document.addEventListener("click",function(e){
+    var opt=e.target.closest?e.target.closest(".qopt"):null;
+    if(!opt){return;}
+    var f=opt.closest(".qflow");
+    var nb=nextOf(f)||document.getElementById("qnext");
+    var ok=opt.dataset&&opt.dataset.ok!=null
+      ? String(opt.dataset.ok)==="1"
+      : /(^|\s)(ok|right|correct)(\s|$)/.test(opt.className||"");
+    if(ok){advance(nb);} else {show(nb); if(nb){nb.disabled=false;}}
+  },true);
+  document.addEventListener("click",function(e){
+    var chk=e.target.closest?e.target.closest("[data-check]"):null;
+    if(!chk){return;}
+    var step=stepOf(chk)||chk.parentElement;
+    setTimeout(function(){
+      var f=step.closest(".qflow");
+      var nb=nextOf(f)||document.getElementById("qnext");
+      if(step.querySelectorAll("input.bad").length===0){advance(nb);} else {show(nb);}
+    },170);
+  },true);
+})();
+</script>
+<!-- ===== 批注模块 v1（2026-11-25）｜删掉这一段即整体移除 =====
+     用法：整段粘在 </body> 前。自动加「批注」按钮 + 浮层，不改课件其他代码。
+     快捷键：A 开关批注 · B 画笔 · E 橡皮 · L 圈选擦 · Ctrl+Z 撤销 · Esc 退出。
+     画布只有一屏大小，笔迹按文档坐标存，滚动时重绘 → 笔迹钉在内容上，4K 屏也不爆内存。
+     橡皮＝整笔擦除（碰到哪一笔删哪一笔）；圈选擦＝画一个圈，圈住范围内的笔迹全部清掉，只清笔迹、不动课件内容。
+-->
+<style id="an-style">
+#anCanvas{position:fixed;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}
+html.an-on #anCanvas{pointer-events:auto;cursor:crosshair}
+#anBar{position:fixed;left:16px;bottom:16px;z-index:69;display:none;align-items:center;gap:6px;
+  background:rgba(255,255,255,.94);border:1px solid var(--line,#dde3e8);border-radius:6px;
+  padding:7px 9px;box-shadow:0 6px 18px rgba(16,24,32,.10);backdrop-filter:blur(8px);
+  font:13px/1 "Microsoft YaHei","PingFang SC",sans-serif;color:#5d6b76}
+html.an-on #anBar{display:flex}
+#anBar button{border:1px solid var(--line,#dde3e8);background:#fff;color:#5d6b76;border-radius:4px;
+  padding:5px 9px;cursor:pointer;font:inherit;transition:background .18s,border-color .18s,color .18s}
+#anBar button:hover{border-color:#1f4e79;color:#1f4e79}
+#anBar button.on{background:#1f4e79;border-color:#1f4e79;color:#fff}
+#anBar .dot{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.18);cursor:pointer}
+#anBar .dot.on{box-shadow:0 0 0 2px #1f4e79}
+#anBar .sep{width:1px;height:18px;background:var(--line,#dde3e8);margin:0 2px}
+#anToggle{border:1px solid var(--line,#dde3e8);background:transparent;color:#5d6b76;border-radius:3px;
+  padding:4px 10px;cursor:pointer;font:12.5px/1 "Microsoft YaHei",sans-serif}
+#anToggle:hover{border-color:#1f4e79;color:#1f4e79}
+#anToggle.on{background:#1f4e79;border-color:#1f4e79;color:#fff}
+</style>
+<script id="an-script">
+(function(){
+  if(window.__anInit) return; window.__anInit=1;
+  var root=document.documentElement;
+  var cv=document.createElement('canvas'); cv.id='anCanvas';
+  var ctx=cv.getContext('2d');
+  var ops=[];                         // 每一笔：{color,size,pts:[[x,y]…]}，坐标＝文档坐标
+  var hist=[];                        // 撤销栈：{kind:'add'} / {kind:'del',items:[{i,op}…]}
+  var mode='pen', color='#e02b2b', size=4, active=false, drawing=false, cur=null, lastE=null;
+  var lasso=null;                     // 圈选擦：正在拖的圈（不落笔，只做预览）
+  var W=0, H=0, DPR=Math.min(window.devicePixelRatio||1,2), raf=0;
+
+  function fit(){
+    W=document.documentElement.clientWidth||window.innerWidth;
+    H=document.documentElement.clientHeight||window.innerHeight;
+    cv.width=Math.round(W*DPR); cv.height=Math.round(H*DPR);
+    cv.style.width=W+'px'; cv.style.height=H+'px';
+    paint();
+  }
+  function paint(preview){
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+    ctx.clearRect(0,0,W,H);
+    ctx.save(); ctx.translate(0,-window.scrollY || 0);
+    for(var i=0;i<ops.length;i++) stroke(ops[i]);
+    if(preview && preview.length>2) previewPath(preview);
+    ctx.restore();
+    ctx.setTransform(1,0,0,1,0,0);
+  }
+  function stroke(o){
+    if(!o.pts.length) return;
+    ctx.save();
+    ctx.strokeStyle=o.color; ctx.fillStyle=o.color;
+    ctx.lineWidth=o.size; ctx.lineCap='round'; ctx.lineJoin='round';
+    ctx.beginPath();
+    if(o.pts.length===1){ ctx.arc(o.pts[0][0],o.pts[0][1],o.size/2,0,Math.PI*2); ctx.fill(); }
+    else{ ctx.moveTo(o.pts[0][0],o.pts[0][1]);
+          for(var i=1;i<o.pts.length;i++) ctx.lineTo(o.pts[i][0],o.pts[i][1]);
+          ctx.stroke(); }
+    ctx.restore();
+  }
+  function seg(o,a,b){
+    ctx.save(); ctx.strokeStyle=o.color; ctx.lineWidth=o.size; ctx.lineCap='round'; ctx.lineJoin='round';
+    ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke(); ctx.restore();
+  }
+  /* 圈选预览：半透明蓝虚线，抬手就消失（不落笔） */
+  function previewPath(pts){
+    ctx.save();
+    ctx.setLineDash([6,5]);
+    ctx.strokeStyle='#1f4e79'; ctx.lineWidth=1.6;
+    ctx.fillStyle='rgba(31,78,121,.06)';
+    ctx.beginPath(); ctx.moveTo(pts[0][0],pts[0][1]);
+    for(var i=1;i<pts.length;i++) ctx.lineTo(pts[i][0],pts[i][1]);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.restore();
+  }
+  function pos(e){ return [e.clientX, e.clientY + (window.scrollY||0)]; }
+  /* 实时落笔必须重新套一层 DPR 变换：paint() 结尾会把变换复位成 1，
+     不复位的话 125%/150%/200% 缩放的屏幕上笔迹会缩到左上角去（本次踩坑处） */
+  function live(){ ctx.setTransform(DPR,0,0,DPR,0,0); }
+  function onView(y){ return y - (window.scrollY||0); }
+  function eraserRad(){ return size<=2 ? 9 : (size<=4 ? 15 : 23); }
+
+  /* ---- 橡皮：整笔擦除 ---- */
+  function near(o,x,y,rad){
+    var r2=rad*rad, i;
+    for(i=0;i<o.pts.length;i++){
+      var dx=o.pts[i][0]-x, dy=o.pts[i][1]-y;
+      if(dx*dx+dy*dy<=r2) return true;
+    }
+    for(i=1;i<o.pts.length;i++){
+      var a=o.pts[i-1], b=o.pts[i];
+      if(distSeg(x,y,a[0],a[1],b[0],b[1])<=rad) return true;
+    }
+    return false;
+  }
+  function distSeg(px,py,x1,y1,x2,y2){
+    var dx=x2-x1, dy=y2-y1, l=dx*dx+dy*dy;
+    var t = l ? ((px-x1)*dx + (py-y1)*dy)/l : 0;
+    t = t<0?0:(t>1?1:t);
+    var qx=x1+t*dx, qy=y1+t*dy;
+    return Math.sqrt((px-qx)*(px-qx) + (py-qy)*(py-qy));
+  }
+  function kill(list){
+    if(!list.length) return;
+    list.sort(function(a,b){return a-b;});
+    var items=[], i;
+    for(i=0;i<list.length;i++) items.push({i:list[i], op:ops[list[i]]});
+    for(i=list.length-1;i>=0;i--) ops.splice(list[i],1);
+    hist.push({kind:'del', items:items});
+  }
+  function eraseAt(x,y,rad){
+    var hit=[], i;
+    for(i=ops.length-1;i>=0;i--){ if(near(ops[i],x,y,rad)) hit.push(i); }
+    if(!hit.length) return false;
+    kill(hit); paint(); return true;
+  }
+  /* ---- 圈选擦：射线法判断点在不在圈里；一笔过半在圈内就清掉 ---- */
+  function inPoly(x,y,pts){
+    var c=false, n=pts.length, i, j;
+    for(i=0,j=n-1;i<n;j=i++){
+      var yi=pts[i][1], yj=pts[j][1];
+      if((yi>y)!==(yj>y) && (x < (pts[j][0]-pts[i][0])*(y-yi)/(yj-yi)+pts[i][0])) c=!c;
+    }
+    return c;
+  }
+  function lassoKill(pts){
+    if(pts.length<8) return 0;                    // 太小的圈当误触，不动
+    var hit=[], i, k;
+    for(i=0;i<ops.length;i++){
+      var o=ops[i], n=o.pts.length, inside=0;
+      for(k=0;k<n;k++){ if(inPoly(o.pts[k][0],o.pts[k][1],pts)) inside++; }
+      if(inside>0 && inside*2>=n) hit.push(i);
+    }
+    if(!hit.length) return 0;
+    kill(hit); paint(); return hit.length;
+  }
+  function undo(){
+    var a=hist.pop(); if(!a) return;
+    if(a.kind==='add'){ ops.pop(); }
+    else { for(var i=0;i<a.items.length;i++) ops.splice(a.items[i].i,0,a.items[i].op); }
+    paint();
+  }
+
+  cv.addEventListener('pointerdown',function(e){
+    if(!active) return;
+    e.preventDefault();
+    try{ cv.setPointerCapture(e.pointerId); }catch(_){}
+    drawing=true;
+    var p=pos(e);
+    if(mode==='eraser'){ lastE=p; eraseAt(p[0],p[1],eraserRad()); return; }
+    if(mode==='lasso'){ lasso=[p]; paint(lasso); return; }
+    cur={color:color,size:size,pts:[p]};
+    ops.push(cur); hist.push({kind:'add'});
+    live(); stroke(cur);
+  });
+  cv.addEventListener('pointermove',function(e){
+    if(!drawing) return;
+    e.preventDefault();
+    var p=pos(e);
+    if(mode==='eraser'){
+      if(lastE && Math.abs(p[0]-lastE[0])<3 && Math.abs(p[1]-lastE[1])<3) return;
+      lastE=p; eraseAt(p[0],p[1],eraserRad()); return;
+    }
+    if(mode==='lasso'){
+      if(!lasso) return;
+      var lp=lasso[lasso.length-1];
+      if(Math.abs(p[0]-lp[0])<3 && Math.abs(p[1]-lp[1])<3) return;
+      lasso.push(p); paint(lasso); return;
+    }
+    if(!cur) return;
+    var last=cur.pts[cur.pts.length-1];
+    if(Math.abs(p[0]-last[0])<1.2 && Math.abs(p[1]-last[1])<1.2) return;
+    cur.pts.push(p);
+    live();
+    seg(cur,[last[0],onView(last[1])],[p[0],onView(p[1])]);
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(t){
+    cv.addEventListener(t,function(){
+      drawing=false;
+      if(lasso){ var n=lassoKill(lasso); lasso=null; paint(); }
+      cur=null; lastE=null;
+    });
+  });
+
+  var bar=document.createElement('div'); bar.id='anBar';
+  bar.innerHTML=
+    '<button data-m="pen" class="on">画笔</button>'+
+    '<button data-m="eraser">橡皮</button>'+
+    '<button data-m="lasso" title="画一个圈，圈里的笔迹全部清掉">圈选擦</button>'+
+    '<span class="sep"></span>'+
+    '<span class="dot on" data-c="#e02b2b" style="background:#e02b2b"></span>'+
+    '<span class="dot" data-c="#1f4e79" style="background:#1f4e79"></span>'+
+    '<span class="dot" data-c="#111111" style="background:#111"></span>'+
+    '<span class="dot" data-c="#f2b81c" style="background:#f2b81c"></span>'+
+    '<span class="sep"></span>'+
+    '<button data-s="2">细</button><button data-s="4" class="on">中</button><button data-s="7">粗</button>'+
+    '<span class="sep"></span>'+
+    '<button id="anUndo">撤销</button><button id="anClear">清空</button><button id="anExit">退出</button>';
+
+  function syncUI(){
+    bar.querySelectorAll('[data-m]').forEach(function(b){b.classList.toggle('on',b.dataset.m===mode);});
+    bar.querySelectorAll('.dot').forEach(function(d){d.classList.toggle('on',d.dataset.c===color);});
+    bar.querySelectorAll('[data-s]').forEach(function(b){b.classList.toggle('on',+b.dataset.s===size);});
+    cv.style.cursor = mode==='eraser' ? 'not-allowed' : 'crosshair';
+  }
+  bar.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.dataset.m){ mode=t.dataset.m; if(mode!=='lasso') lasso=null; }
+    else if(t.dataset.c){ color=t.dataset.c; mode='pen'; }
+    else if(t.dataset.s){ size=+t.dataset.s; }
+    else if(t.id==='anUndo'){ undo(); }
+    else if(t.id==='anClear'){ ops=[]; hist=[]; paint(); }
+    else if(t.id==='anExit'){ setActive(false); }
+    syncUI();
+  });
+
+  var toggle=document.createElement('button'); toggle.id='anToggle'; toggle.type='button'; toggle.textContent='批注';
+  var tools=document.querySelector('.tools');
+  var inBar=!!tools;
+  if(inBar){ tools.appendChild(toggle); }
+  else {
+    toggle.style.cssText='position:fixed;left:16px;bottom:16px;z-index:69;padding:7px 13px;border-radius:20px;'+'background:rgba(255,255,255,.94);box-shadow:0 4px 14px rgba(16,24,32,.12);backdrop-filter:blur(6px)';
+    document.body.appendChild(toggle);
+  }
+
+  function setActive(v){
+    active=v;
+    root.classList.toggle('an-on',v);
+    toggle.classList.toggle('on',v);
+    if(!inBar) toggle.style.display = v?'none':'';
+    cv.style.pointerEvents = v?'auto':'none';
+    if(v){ fit(); syncUI(); }
+  }
+  toggle.addEventListener('click',function(){ setActive(!active); });
+
+  window.addEventListener('scroll',function(){
+    if(!ops.length && !lasso) return;
+    if(raf) return;
+    raf=requestAnimationFrame(function(){ raf=0; paint(lasso); });
+  },{passive:true});
+  window.addEventListener('resize',function(){ fit(); });
+
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA') return;
+    var k=e.key.toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&k==='z'){ if(active){ e.preventDefault(); undo(); } return; }
+    if(e.ctrlKey||e.metaKey||e.altKey) return;
+    if(k==='a'){ e.preventDefault(); setActive(!active); }
+    else if(active&&k==='e'){ mode='eraser'; syncUI(); }
+    else if(active&&k==='b'){ mode='pen'; syncUI(); }
+    else if(active&&k==='l'){ mode='lasso'; syncUI(); }
+    else if(active&&k==='escape'){ setActive(false); }
+  });
+
+  document.body.appendChild(cv); document.body.appendChild(bar);
+  fit();
+  window.addEventListener('load',fit);
+  setTimeout(fit,400);
+})();
+</script>
+<!-- ===== 批注模块 v1 结束 ===== -->
+
+
+
+11-25）｜删掉这一段即整体移除 =====
+     用法：整段粘在 </body> 前。自动加「批注」按钮 + 浮层，不改课件其他代码。
+     快捷键：A 开关批注 · E 橡皮 · B 画笔 · Ctrl+Z 撤销 · Esc 退出。
+     做法：画布只有一屏大小，笔迹按文档坐标存，滚动时重绘 → 笔迹钉在内容上，4K 屏也不爆内存。
+-->
+<style id="an-style">
+#anCanvas{position:fixed;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}
+html.an-on #anCanvas{pointer-events:auto;cursor:crosshair}
+#anBar{position:fixed;left:16px;bottom:16px;z-index:69;display:none;align-items:center;gap:6px;
+  background:rgba(255,255,255,.94);border:1px solid var(--line,#dde3e8);border-radius:6px;
+  padding:7px 9px;box-shadow:0 6px 18px rgba(16,24,32,.10);backdrop-filter:blur(8px);
+  font:13px/1 "Microsoft YaHei","PingFang SC",sans-serif;color:#5d6b76}
+html.an-on #anBar{display:flex}
+#anBar button{border:1px solid var(--line,#dde3e8);background:#fff;color:#5d6b76;border-radius:4px;
+  padding:5px 9px;cursor:pointer;font:inherit;transition:background .18s,border-color .18s,color .18s}
+#anBar button:hover{border-color:#1f4e79;color:#1f4e79}
+#anBar button.on{background:#1f4e79;border-color:#1f4e79;color:#fff}
+#anBar .dot{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.18);cursor:pointer}
+#anBar .dot.on{box-shadow:0 0 0 2px #1f4e79}
+#anBar .sep{width:1px;height:18px;background:var(--line,#dde3e8);margin:0 2px}
+#anToggle{border:1px solid var(--line,#dde3e8);background:transparent;color:#5d6b76;border-radius:3px;
+  padding:4px 10px;cursor:pointer;font:12.5px/1 "Microsoft YaHei",sans-serif}
+#anToggle:hover{border-color:#1f4e79;color:#1f4e79}
+#anToggle.on{background:#1f4e79;border-color:#1f4e79;color:#fff}
+</style>
+<script id="an-script">
+(function(){
+  if(window.__anInit) return; window.__anInit=1;
+  var root=document.documentElement;
+  var cv=document.createElement('canvas'); cv.id='anCanvas';
+  var ctx=cv.getContext('2d');
+  var ops=[];                       // 笔画：{mode,color,size,pts:[[x,y]…]}，坐标=文档坐标
+  var mode='pen', color='#e02b2b', size=3, active=false, drawing=false, cur=null;
+  var W=0, H=0, DPR=Math.min(window.devicePixelRatio||1,2), raf=0;
+
+  function fit(){
+    W=document.documentElement.clientWidth||window.innerWidth;
+    H=document.documentElement.clientHeight||window.innerHeight;
+    cv.width=Math.round(W*DPR); cv.height=Math.round(H*DPR);
+    cv.style.width=W+'px'; cv.style.height=H+'px';
+    paint();
+  }
+  function paint(){
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+    ctx.clearRect(0,0,W,H);
+    ctx.save(); ctx.translate(0,-window.scrollY || 0);
+    for(var i=0;i<ops.length;i++) stroke(ops[i]);
+    ctx.restore();
+  }
+  function stroke(o){
+    if(!o.pts.length) return;
+    ctx.save();
+    ctx.globalCompositeOperation = o.mode==='eraser' ? 'destination-out' : 'source-over';
+    ctx.strokeStyle=o.color; ctx.fillStyle=o.color;
+    ctx.lineWidth=o.size; ctx.lineCap='round'; ctx.lineJoin='round';
+    ctx.beginPath();
+    if(o.pts.length===1){ ctx.arc(o.pts[0][0],o.pts[0][1],o.size/2,0,Math.PI*2); ctx.fill(); }
+    else{ ctx.moveTo(o.pts[0][0],o.pts[0][1]);
+          for(var i=1;i<o.pts.length;i++) ctx.lineTo(o.pts[i][0],o.pts[i][1]);
+          ctx.stroke(); }
+    ctx.restore();
+  }
+  function seg(o,a,b){
+    ctx.save();
+    ctx.globalCompositeOperation = o.mode==='eraser' ? 'destination-out' : 'source-over';
+    ctx.strokeStyle=o.color; ctx.lineWidth=o.size; ctx.lineCap='round'; ctx.lineJoin='round';
+    ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke();
+    ctx.restore();
+  }
+  function pos(e){ return [e.clientX, e.clientY + (window.scrollY||0)]; }
+  function onView(x,y){ return y - (window.scrollY||0); }     // 文档 y → 屏幕 y
+
+  cv.addEventListener('pointerdown',function(e){
+    if(!active) return;
+    e.preventDefault();
+    try{ cv.setPointerCapture(e.pointerId); }catch(_){}
+    drawing=true;
+    var p=pos(e);
+    cur={mode:mode,color:color,size:(mode==='eraser'?size*3.2:size),pts:[p]};
+    ops.push(cur);
+    stroke({mode:cur.mode,color:cur.color,size:cur.size,pts:[p]});
+  });
+  cv.addEventListener('pointermove',function(e){
+    if(!drawing||!cur) return;
+    e.preventDefault();
+    var p=pos(e), last=cur.pts[cur.pts.length-1];
+    if(Math.abs(p[0]-last[0])<1.2 && Math.abs(p[1]-last[1])<1.2) return;
+    cur.pts.push(p);
+    seg({mode:cur.mode,color:cur.color,size:cur.size},[last[0],onView(last[0],last[1])],[p[0],onView(p[0],p[1])]);
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(t){
+    cv.addEventListener(t,function(){ drawing=false; cur=null; });
+  });
+
+  var bar=document.createElement('div'); bar.id='anBar';
+  bar.innerHTML=
+    '<button data-m="pen" class="on">画笔</button>'+
+    '<button data-m="eraser">橡皮</button>'+
+    '<span class="sep"></span>'+
+    '<span class="dot on" data-c="#e02b2b" style="background:#e02b2b"></span>'+
+    '<span class="dot" data-c="#1f4e79" style="background:#1f4e79"></span>'+
+    '<span class="dot" data-c="#111111" style="background:#111"></span>'+
+    '<span class="dot" data-c="#f2b81c" style="background:#f2b81c"></span>'+
+    '<span class="sep"></span>'+
+    '<button data-s="2">细</button><button data-s="4" class="on">中</button><button data-s="7">粗</button>'+
+    '<span class="sep"></span>'+
+    '<button id="anUndo">撤销</button><button id="anClear">清空</button><button id="anExit">退出</button>';
+
+  function syncUI(){
+    bar.querySelectorAll('[data-m]').forEach(function(b){b.classList.toggle('on',b.dataset.m===mode);});
+    bar.querySelectorAll('.dot').forEach(function(d){d.classList.toggle('on',d.dataset.c===color);});
+    bar.querySelectorAll('[data-s]').forEach(function(b){b.classList.toggle('on',+b.dataset.s===size);});
+    cv.style.cursor = mode==='eraser' ? 'cell' : 'crosshair';
+  }
+  bar.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.dataset.m){ mode=t.dataset.m; }
+    else if(t.dataset.c){ color=t.dataset.c; mode='pen'; }
+    else if(t.dataset.s){ size=+t.dataset.s; }
+    else if(t.id==='anUndo'){ ops.pop(); paint(); }
+    else if(t.id==='anClear'){ ops=[]; paint(); }
+    else if(t.id==='anExit'){ setActive(false); }
+    syncUI();
+  });
+
+  var toggle=document.createElement('button'); toggle.id='anToggle'; toggle.type='button'; toggle.textContent='批注';
+  var tools=document.querySelector('.tools');
+  var inBar=!!tools;
+  if(inBar){ tools.appendChild(toggle); }
+  else {
+    toggle.style.cssText='position:fixed;left:16px;bottom:16px;z-index:69;padding:7px 13px;border-radius:20px;'+'background:rgba(255,255,255,.94);box-shadow:0 4px 14px rgba(16,24,32,.12);backdrop-filter:blur(6px)';
+    document.body.appendChild(toggle);
+  }
+
+  function setActive(v){
+    active=v;
+    root.classList.toggle('an-on',v);
+    toggle.classList.toggle('on',v);
+    if(!inBar) toggle.style.display = v?'none':'';
+    cv.style.pointerEvents = v?'auto':'none';
+    if(v){ fit(); syncUI(); }
+  }
+  toggle.addEventListener('click',function(){ setActive(!active); });
+
+  /* 滚动/翻段后重绘：笔迹钉在内容上 */
+  window.addEventListener('scroll',function(){
+    if(!ops.length) return;
+    if(raf) return;
+    raf=requestAnimationFrame(function(){ raf=0; paint(); });
+  },{passive:true});
+  window.addEventListener('resize',function(){ fit(); });
+
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA') return;
+    var k=e.key.toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&k==='z'){ if(active){ e.preventDefault(); ops.pop(); paint(); } return; }
+    if(e.ctrlKey||e.metaKey||e.altKey) return;
+    if(k==='a'){ e.preventDefault(); setActive(!active); }
+    else if(active&&k==='e'){ mode='eraser'; syncUI(); }
+    else if(active&&k==='b'){ mode='pen'; syncUI(); }
+    else if(active&&k==='escape'){ setActive(false); }
+  });
+
+  document.body.appendChild(cv); document.body.appendChild(bar);
+  fit();
+  window.addEventListener('load',fit);
+  setTimeout(fit,400);
+})();
+</script>
+<!-- ===== 批注模块 v1 结束 ===== -->
+
+</body></html>
